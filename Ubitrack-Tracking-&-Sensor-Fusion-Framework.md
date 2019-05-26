@@ -15,17 +15,17 @@ Ubuntu Linux 18.04
 
 - Install system packages
 
-    `$ sudo apt-get update`
-    `$ sudo apt-get upgrade`
-    `$ sudo apt-get install build-essential`
+        `$ sudo apt-get update`
+        `$ sudo apt-get upgrade`
+        `$ sudo apt-get install build-essential`
 
-    `$ sudo apt-get install libv4l-dev qv4l2`
-    `$ sudo apt-get install opencl-headers`
-    `$ sudo apt-get install ocl-icd-opencl-dev`
-    `$ sudo apt-get install libusb-1.0-0-dev`
-    `$ sudo apt-get install libgtk2.0-dev pkg-config`
-    `$ sudo apt-get install libomp-dev`
-    `$ sudo apt-get install systemtap-sdt-dev`
+        `$ sudo apt-get install libv4l-dev qv4l2`
+        `$ sudo apt-get install opencl-headers`
+        `$ sudo apt-get install ocl-icd-opencl-dev`
+        `$ sudo apt-get install libusb-1.0-0-dev`
+        `$ sudo apt-get install libgtk2.0-dev pkg-config`
+        `$ sudo apt-get install libomp-dev`
+        `$ sudo apt-get install systemtap-sdt-dev`
 
 - Install Graphics Drivers (Nvidia Howto: https://linuxconfig.org/how-to-install-the-nvidia-drivers-on-ubuntu-18-04-bionic-beaver-linux)
     $ sudo add-apt-repository ppa:graphics-drivers/ppa
