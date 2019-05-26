@@ -6,4 +6,4 @@ Preliminary docs for installation and usage are collected here:
 
 We started to collect some basic dfg examples in a repository:
 
-- [Ubitrack DFG Examples](https://github.com/Ubitrack/ubitrack_dfg_examples/))
+- [Ubitrack DFG Examples](https://github.com/Ubitrack/ubitrack_dfg_examples/)
