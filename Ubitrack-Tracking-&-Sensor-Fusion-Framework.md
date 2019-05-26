@@ -28,12 +28,14 @@ Ubuntu Linux 18.04
         $ sudo apt-get install systemtap-sdt-dev
 
 - Install Graphics Drivers (Nvidia Howto: https://linuxconfig.org/how-to-install-the-nvidia-drivers-on-ubuntu-18-04-bionic-beaver-linux)
+
         $ sudo add-apt-repository ppa:graphics-drivers/ppa
         $ sudo apt update
         $ ubuntu-drivers devices
         $ sudo ubuntu-drivers autoinstall
 
-- Install CUDA
+- Install CUDA  (optional)
+
     $ wget https://developer.nvidia.com/compute/cuda/10.0/Prod/local_installers/cuda-repo-ubuntu1804-10-0-local-10.0.130-410.48_1.0-1_amd64
         $ mv cuda-repo-ubuntu1804-10-0-local-10.0.130-410.48_1.0-1_amd64 cuda-repo-ubuntu1804-10-0-local-10.0.130-410.48_1.0-1_amd64.deb
 
@@ -51,17 +53,20 @@ Ubuntu Linux 18.04
         $ sudo make
         $ ./deviceQuery
 
-- ZED Stereo Camera SDK
+- ZED Stereo Camera SDK (optional)
+
         $ wget https://download.stereolabs.com/zedsdk/2.7/ubuntu18
         $ mv ubuntu18 ZED_SDK_Ubuntu18_v2.7.1.run
         $ chmod +x ./ZED_SDK_Ubuntu18_v2.7.1.run
         $ ./ZED_SDK_Ubuntu18_v2.7.1.run  
 
 - Install developer Tools
+
         $ sudo apt-get install git cmake
         $ sudo apt-get install python3-pip python3-dev
 
 - Install conan package manager
+
         $ sudo pip3 install --upgrade conan
         $ conan remote add bincrafters "https://api.bintray.com/conan/bincrafters/public-conan"
         $ conan remote add camposs "https://conan.campar.in.tum.de/api/conan/conan-camposs"
@@ -73,6 +78,7 @@ Ubuntu Linux 18.04
         $ conan profile update settings.compiler.libcxx=libstdc++11 default
 
 - To build an Ubuntu 1.3 release:
+
         $ sudo pip3 install doit
         $ git clone https://github.com/ubitrack/ubitrack_release_tools.git
         $ cp custom_options_example.yml local_options.yml
@@ -84,4 +90,5 @@ Ubuntu Linux 18.04
   maybe needs fix: only python3 executable is installed but python is missing
   should be corrected in python_dev-config package; temporary fix:
 
-    $ sudo ln -s /usr/bin/python3 /usr/local/bin/python
+        $ sudo ln -s /usr/bin/python3 /usr/local/bin/python
+
