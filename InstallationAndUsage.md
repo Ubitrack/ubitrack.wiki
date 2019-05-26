@@ -92,3 +92,18 @@ Ubuntu Linux 18.04
 
         $ sudo ln -s /usr/bin/python3 /usr/local/bin/python
 
+
+# Usage:
+
+First install an instance of ubitrack into a local directory (self contained install). This is shown using the `ubitrack_dfg_examples` repository:
+
+       $ git clone https://github.com/Ubitrack/ubitrack_dfg_examples/
+       $ cd ubitrack_dfg_examples && mkdir build && cd build
+       $ conan install .. --build missing
+       
+Then use the installed runtime to launch dataflows like this:
+
+       $ source activate_run.sh
+       $ ./bin/utGLFWConsole ../dfgs/basic/basic_videodisplay_opencv.dfg
+
+and you should see a live video-texture from your first (opencv) camera.
